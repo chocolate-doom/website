@@ -8,6 +8,8 @@ To edit a page, send a pull request to [the Github repository for the website](h
 
 Text for the pages on this website is written in [Markdown](https://en.wikipedia.org/wiki/Markdown). This mostly looks like plain text, with some special syntax for adding formatting. [There's a cheat sheet here](https://www.markdownguide.org/cheat-sheet/) with a summary.
 
+You'll also want to make use of some of the site's custom Jekyll formatting - that's documented on the [Jekyll formatting](/Jekyll_formatting.md) page.
+
 ## TC instructions {#tc_instructions}
 
 One aim of this site is to add instructions on how to play [TCs](/Category:TCs.md) under Chocolate Doom. You can help by adding pages for TCs which have not yet been documented.
