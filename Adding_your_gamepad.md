@@ -32,7 +32,7 @@ The following information is needed:
 
 This information is important; please include it in your report. A log of output from the program will be saved to the file \'joytest.log\'.
 
-Compiled Windows binaries for the joytest program [can be downloaded here](http://www.chocolate-doom.org/joytest.zip). On other operating systems you\'ll need to compile it yourself (source code link is below).
+A compiled Windows binary for the joytest program [can be downloaded here](https://github.com/chocolate-doom/joytest/releases/download/1.0/joytest.zip). On other operating systems you\'ll need to compile it yourself (source code link is below).
 
 ### Step 1 {#step_1}
 
@@ -89,5 +89,5 @@ Email your report [to this address](mailto:fraggle@removethisbit.gmail.com) (rem
 
 ## External links {#external_links}
 
-- [joytest Windows binary](http://www.chocolate-doom.org/joytest.zip)
+- [joytest Windows binary](https://github.com/chocolate-doom/joytest/releases/download/1.0/joytest.zip)
 - [joytest source code](https://github.com/chocolate-doom/joytest) on Github.
