@@ -2,6 +2,16 @@
 ---
 This website is based on [Markdown](https://en.wikipedia.org/wiki/Markdown) and [Jekyll](https://en.wikipedia.org/wiki/Jekyll_(software)), with various functionality to reproduce some of the features of MediaWiki. This page details how to use some of this functionality.
 
+### Page titles and filenames
+
+Page titles are automatically derived from the filename, with the following translations applied:
+
+ * The `.md` extension is stripped.
+ * Underscores are replaced by spaces, so `Chocolate_Doom.md` becomes an article named "Chocolate Doom".
+ * Double-underscores are replaced by a `/` character, so `Setup__Compatibility.md` becomes an article named "Setup/Compatibility"
+
+Unlike MediaWiki, there is no requirement that the first character of a page's title or filename is capitalized, so pages like [v2-branch](/v2-branch.md) are shown as intended. However, please capitalize page names unless there's a specific reason they shouldn't be capitalized.
+
 ### Categories
 
 Pages can be placed in categories, and most pages should be placed in at least one category. To place a page in a category, add the `categories:` list in the front matter:
