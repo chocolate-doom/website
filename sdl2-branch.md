@@ -4,7 +4,7 @@ redirect_from:
 categories:
  - Inactive_branches
 ---
-**sdl2-branch** was a branch of Chocolate Doom that ports the codebase to SDL version 2.0. This new version of the SDL library has a number of enhancements over the old SDL v1.2 that Chocolate Doom has used until now. Among other things it opens the door to possible ports to iOS and Android. Now complete, sdl2-branch has become the new codebase for Chocolate Doom; Chocolate Doom v3.0.0 is the first release based on the new SDL2 codebase.
+**sdl2-branch** was a branch of Chocolate Doom that ported the codebase to SDL version 2.0. This new version of the SDL library had a number of enhancements over the old SDL v1.2 that Chocolate Doom previously used. Among other things it opened the door to possible ports to iOS and Android. sdl2-branch became the new codebase with the release of Chocolate Doom v3.0.0.
 
 ## New features {#new_features}
 

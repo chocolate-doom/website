@@ -10,7 +10,7 @@ strife-branch r1986, showing the first level of Strife.
 
 **strife-branch** is a branch of Chocolate Doom that developed support for [Strife](https://en.wikipedia.org/wiki/Strife_(video_game)). strife-branch was derived from [raven-branch](/raven-branch.md) and developed by [Quasar](https://doomwiki.org/wiki/James_Haley_(Quasar)) and [Kaiser](https://doomwiki.org/wiki/Samuel_Villarreal_(Kaiser)) (author of [SvStrife](https://doomwiki.org/wiki/SvStrife)).
 
-Unlike the case of raven-branch, where the source code to Heretic and Hexen has been published under the [GNU GPL](https://en.wikipedia.org/wiki/GNU_GPL), the Strife source code has never been publically released; indeed, the source code itself appears to have been lost by the developers, and Rogue, the company that originally developed Strife, no longer exists. The Strife binaries were therefore reverse engineered to develop an accurate source port. This presented both technical and legal obstacles to development.
+Unlike the case of raven-branch, where the source code to Heretic and Hexen was published under the [GNU GPL](https://en.wikipedia.org/wiki/GNU_GPL), the Strife source code has never been publically released; indeed, the source code itself appears to have been lost by the developers, and Rogue, the company that originally developed Strife, no longer exists. The Strife binaries were therefore reverse engineered to develop an accurate source port. This presented both technical and legal obstacles to development.
 
 The branch is now obsolete and remaining Strife work was completed on [v2-branch](/v2-branch.md).
 
