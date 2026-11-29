@@ -6,7 +6,7 @@ redirect_from:
 categories:
  - Forks
 ---
-{% image filename:"Newlogo.jpg" %}
+{% image filename:"Marshmallow_Doom_new_logo.jpg" %}
 The Marshmallow Doom icon
 {% endimage %}
 
@@ -22,7 +22,7 @@ Marshmallow Doom is a fork of the [Crispy Doom](/Crispy_Doom.md) source port. It
 
 ### The Datapad {#the_datapad}
 
-{% image filename:"Datapad.png" %}
+{% image filename:"Marshmallow_Doom_datapad.png" %}
 The datapad gives the player quick access to many powerful options
 {% endimage %}
 
@@ -43,7 +43,7 @@ Most of what Marshmallow Doom has to offer can be accessed on the player\'s data
 
 #### Player Profile {#player_profile}
 
-{% image filename:"Profile.png" %}
+{% image filename:"Marshmallow_Doom_profile.png" %}
 The player profile tracks all-time frags, accuracy, treasure score, and more
 {% endimage %}
 
@@ -61,7 +61,7 @@ A few statistics tracked by the player profile:
 
 #### PKE Meter {#pke_meter}
 
-{% image filename:"Pkemeter.png" %}
+{% image filename:"Marshmallow_Doom_Pkemeter.png" %}
 The PKE meter reports a high danger level in E2M8
 {% endimage %}
 
