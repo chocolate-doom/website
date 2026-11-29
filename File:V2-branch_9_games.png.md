@@ -8,7 +8,7 @@ categories:
  - Hexen_screenshots
  - Strife_screenshots
 ---
-Nine Doom engine-based games running simultaneously - a demonstration of [v2-branch](/V2-branch.md).
+Nine Doom engine-based games running simultaneously - a demonstration of [v2-branch](/v2-branch.md).
 
 {% include Doom_screenshot.md  %}
 {% include Heretic_screenshot.md  %}

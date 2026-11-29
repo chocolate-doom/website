@@ -41,4 +41,4 @@ Information on other PCI cards that could potentially be used, along with instru
 
 ## Related pages {#related_pages}
 
-- [Opl-branch](/Opl-branch.md), the source code branch where OPL MIDI support was developed. This includes additional technical information about the design of the feature.
+- [opl-branch](/opl-branch.md), the source code branch where OPL MIDI support was developed. This includes additional technical information about the design of the feature.

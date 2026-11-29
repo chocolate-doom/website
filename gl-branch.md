@@ -10,7 +10,7 @@ Chocolate Doom includes code that scales the original 320x200 VGA display to lar
 
 *gl-branch* uses OpenGL to accomplish the same goal in hardware. This allows scaling to arbitrarily high resolutions while using almost no CPU.
 
-Since its initial development, it was discovered that the same result can be attained using SDL\'s built-in API functions. Similar hardware scaling has therefore been implemented as part of [sdl2-branch](/Sdl2-branch.md) and gl-branch is now considered obsolete.
+Since its initial development, it was discovered that the same result can be attained using SDL\'s built-in API functions. Similar hardware scaling has therefore been implemented as part of [sdl2-branch](/sdl2-branch.md) and gl-branch is now considered obsolete.
 
 ## External links {#external_links}
 

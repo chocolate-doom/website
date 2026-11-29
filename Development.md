@@ -10,7 +10,7 @@ You can browse the Chocolate Doom source code [here](https://github.com/chocolat
 
 Major Chocolate Doom features are developed on separate branches and merged to trunk when complete. There is a list of branches [here](/Category:Branches.md). For now the active ones are:
 
-- [vanilla-net](/Vanilla-net.md) - Branch adding back support for the vanilla networking protocols.
+- [vanilla-net](/vanilla-net.md) - Branch adding back support for the vanilla networking protocols.
 
 Chocolate Doom is designed to be easily forked so that people can develop their own modified versions if they wish. There is a list of forks [here](/Category:Forks.md).
 

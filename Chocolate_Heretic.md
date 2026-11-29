@@ -26,6 +26,6 @@ Screenshots can be found in [:Category:Heretic screenshots](/Category:Heretic_sc
 
 {% include Doomwiki.md page="Heretic" %}
 
-- [Raven-branch](/Raven-branch.md)
+- [raven-branch](/raven-branch.md)
 - [Chocolate Hexen](/Chocolate_Hexen.md)
 - [HHE support](/HHE_support.md)

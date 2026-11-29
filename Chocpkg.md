@@ -2,7 +2,7 @@
 redirect_from:
  - /wiki/index.php/Chocpkg
 ---
-**chocpkg** is Chocolate Doom\'s build system which will be used for all Chocolate Doom builds from [version 3](/Sdl2-branch.md) onwards.
+**chocpkg** is Chocolate Doom\'s build system which will be used for all Chocolate Doom builds from [version 3](/sdl2-branch.md) onwards.
 
 ## Design
 

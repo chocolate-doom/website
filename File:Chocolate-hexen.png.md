@@ -4,6 +4,6 @@ redirect_from:
 categories:
  - Hexen_screenshots
 ---
-Hexen running from the [raven-branch](/Raven-branch.md) code.
+Hexen running from the [raven-branch](/raven-branch.md) code.
 
 {% include Hexen_screenshot.md  %}

@@ -13,7 +13,7 @@ Chocolate Heretic, running from the raven-branch code.
 
 **raven-branch** was a branch in the Chocolate Doom Subversion repository that integrated the source code to the Raven games [Heretic](https://doomwiki.org/wiki/Heretic) and [Hexen](https://doomwiki.org/wiki/Hexen) into the Chocolate Doom code base. The branch was started following the resolution of the [source code licensing issue](https://doomwiki.org/wiki/Raven_source_code_licensing) with the Raven code.
 
-The branch is now obsolete: [v2-branch](/V2-branch.md) followed on from raven-branch, integrating the work that was done in parallel on [strife-branch](/Strife-branch.md).
+The branch is now obsolete: [v2-branch](/v2-branch.md) followed on from raven-branch, integrating the work that was done in parallel on [strife-branch](/strife-branch.md).
 
 ### Design
 
@@ -49,4 +49,4 @@ raven-branch is now obsolete. Version 2.0 of Chocolate Doom integrated the chang
 
 ## External links {#external_links}
 
-- {% include Gitbranch.md name="raven-branch" %} - final version, before the merge into [v2-branch](/V2-branch.md).
+- {% include Gitbranch.md name="raven-branch" %} - final version, before the merge into [v2-branch](/v2-branch.md).

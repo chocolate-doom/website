@@ -4,4 +4,4 @@ redirect_from:
 categories:
  - Setup_tool_screenshots
 ---
-New feature from [v2-branch](/V2-branch.md) that allows Internet and LAN servers to be found and selected automatically from within the setup tool.
+New feature from [v2-branch](/v2-branch.md) that allows Internet and LAN servers to be found and selected automatically from within the setup tool.

@@ -4,6 +4,6 @@ redirect_from:
 categories:
  - Strife_screenshots
 ---
-[strife-branch](/Strife-branch.md), revision 1986.
+[strife-branch](/strife-branch.md), revision 1986.
 
 {% include Strife_screenshot.md  %}

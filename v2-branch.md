@@ -9,7 +9,7 @@ categories:
 Demonstration of v2-branch: nine Doom engine-based games running simultaneously
 {% endimage %}
 
-**v2-branch** was a source code [branch](/Category:Branches.md) that developed version 2.0 of Chocolate Doom. It continued the work started on [raven-branch](/Raven-branch.md) and [strife-branch](/Strife-branch.md).
+**v2-branch** was a source code [branch](/Category:Branches.md) that developed version 2.0 of Chocolate Doom. It continued the work started on [raven-branch](/raven-branch.md) and [strife-branch](/strife-branch.md).
 
 v2-branch is now complete and Chocolate Doom v2.0 can be downloaded via the main [download page](/Downloads.md).
 

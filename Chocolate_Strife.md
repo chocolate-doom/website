@@ -32,5 +32,5 @@ Strife developer James Monroe and John Carmack have both stated that they have n
 
 ## See Also {#see_also}
 
-- [strife-branch](/Strife-branch.md)
+- [strife-branch](/strife-branch.md)
 - [Strife: Veteran Edition](/Strife:_Veteran_Edition.md)

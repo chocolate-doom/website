@@ -4,6 +4,6 @@ redirect_from:
 categories:
  - Heretic_screenshots
 ---
-Chocolate Heretic, from [raven-branch](/Raven-branch.md).
+Chocolate Heretic, from [raven-branch](/raven-branch.md).
 
 {% include Heretic_screenshot.md  %}
