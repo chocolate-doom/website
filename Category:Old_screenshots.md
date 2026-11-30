@@ -1,6 +1,8 @@
 ---
 redirect_from:
  - /wiki/index.php/Category:Old_screenshots
+categories:
+ - Screenshots
 ---
 Screenshots in this category are old and need to be replaced by better screenshots. In particular, screenshots should follow the following rules:
 
