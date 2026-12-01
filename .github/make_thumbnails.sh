@@ -18,8 +18,6 @@
 
 set -euo pipefail
 
-cd _site
-
 rm -rf thumbs
 mkdir thumbs thumbs/icons
 
