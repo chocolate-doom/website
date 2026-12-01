@@ -8,7 +8,7 @@ redirect_from:
  - /index.html
 ---
 
-<img src="/thumbs/Chocolate-doom.png"
+<img src="{% thumbnail_path "Chocolate-doom.png" %}"
      style="width: 40%; float: right;">
 
 <div style="margin-right: 40%;" markdown="1">

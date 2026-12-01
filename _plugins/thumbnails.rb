@@ -1,0 +1,46 @@
+module Jekyll
+
+class IdentifyThumbs < Generator
+    safe true
+    priority :normal
+
+    def generate(site)
+        thumbs = {}
+        site.static_files.each do |f|
+            path = f.relative_path
+            if path.start_with? "/thumbs/"
+                thumbs[path] = f
+            end
+        end
+        site.data[:thumbs] = thumbs
+
+        # Monkey-patch these into the site so other plugins can use them.
+        def site.thumbnail_path(filename)
+            thumb_path = "/thumbs/" + filename
+            # If the thumbnail file exists we use it. If it doesn't exist, it
+            # may be because we're running a dev instance or because we didn't
+            # generate a thumbnail for this file (eg. if it's a small image).
+            # Either way we just link the original (un-thumbnailed) image file.
+            if data[:thumbs].has_key? thumb_path
+                thumb_path
+            else
+                "/images/" + filename
+            end
+        end
+    end
+end
+
+class ThumbnailPath < Liquid::Tag
+    def initialize(tag_name, markup, tokens)
+        super
+        @markup = markup.strip
+    end
+
+    def render(context)
+        context.registers[:site].thumbnail_path(context[@markup])
+    end
+end
+
+end
+
+Liquid::Template.register_tag("thumbnail_path", Jekyll::ThumbnailPath)

@@ -17,12 +17,13 @@ class GalleryboxTag < Liquid::Block
   end
 
   def render(context)
+    site = context.registers[:site]
     attrs = @attributes.transform_values { |v| context[v] }
     caption = super.to_s.strip
     <<~END
       <div class="gallerybox">
         <div class="thumb">
-          <a href="/File:#{attrs["filename"]}.html"><img src="/thumbs/#{attrs["filename"]}"></a>
+          <a href="/File:#{attrs["filename"]}.html"><img src="#{site.thumbnail_path(attrs["filename"])}"></a>
         </div>
         <div class="gallerytext" markdown="1">#{caption}
         </div>

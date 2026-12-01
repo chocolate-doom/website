@@ -8,7 +8,7 @@
 #      illustrations are typically ~300px wide, so we generate them at maximum
 #      of 500x500 so that they look nice on HiDPI screens. If the original
 #      image is already small, or if the thumbnail isn't smaller than the
-#      original image, we just create a symbolic link to the original image.
+#      original image, we don't generate a thumbnail.
 #
 # /thumbs/icons: "Icon quality" thumbnails
 #    - These are used for little icon-sized images such as on the front page.
@@ -35,7 +35,6 @@ for src in images/*; do
 
     if [[ $src_size -lt 70000 ]]; then
         echo "size $src_size, using original."
-        ln -s ../$src $dst
         continue
     fi
 
@@ -51,8 +50,8 @@ for src in images/*; do
     # Never generate a thumbnail that's larger than the source image. In
     # fact, thumbnails need to save at least 10KB or we just use the original.
     if [[ $dst_size -gt $((src_size - 10000)) ]]; then
-        ln -sf ../$src $dst
         echo "produced thumbnail size $dst_size, vs $src_size, using original."
+        rm -f "$dst"
         continue
     fi
 

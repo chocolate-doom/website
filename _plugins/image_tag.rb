@@ -22,6 +22,7 @@ class ImageTag < Liquid::Block
   end
 
   def render(context)
+    site = context.registers[:site]
     attrs = @attributes.transform_values { |v| context[v] }
     caption = super.to_s.strip
     if not caption.empty?
@@ -32,7 +33,7 @@ class ImageTag < Liquid::Block
            style="max-width: #{attrs["width"]}px;">
         <div class="thumbinner">
           <a href="/File:#{attrs["filename"]}.html">
-            <img src="/thumbs/#{attrs["filename"]}" class="thumbimage"
+            <img src="#{site.thumbnail_path(attrs["filename"])}" class="thumbimage"
                  style="max-width: 100%;">
           </a>
           #{caption}
