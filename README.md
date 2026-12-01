@@ -19,5 +19,3 @@ And to run a local server:
 bundle exec jekyll s
 ```
 Look for the line that begins "Server address" that tells you the port number that the local server is running on. It'll usually be at [localhost:4000](http://localhost:4000/).
-
-One problem you may find is that thumbnail images don't appear in pages correctly. To fix this, run `.github/dummy_thumbnails.sh` in your Git workspace to generate dummy thumbnail links.

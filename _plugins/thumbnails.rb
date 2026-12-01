@@ -27,6 +27,14 @@ class IdentifyThumbs < Generator
                 "/images/" + filename
             end
         end
+        def site.thumbnail_icon_path(filename)
+            icon_path = "/thumbs/icons/" + filename
+            if data[:thumbs].has_key? icon_path
+                icon_path
+            else
+                "/images/" + filename
+            end
+        end
     end
 end
 
@@ -41,6 +49,18 @@ class ThumbnailPath < Liquid::Tag
     end
 end
 
+class ThumbnailIconPath < Liquid::Tag
+    def initialize(tag_name, markup, tokens)
+        super
+        @markup = markup.strip
+    end
+
+    def render(context)
+        context.registers[:site].thumbnail_icon_path(context[@markup])
+    end
+end
+
 end
 
 Liquid::Template.register_tag("thumbnail_path", Jekyll::ThumbnailPath)
+Liquid::Template.register_tag("thumbnail_icon_path", Jekyll::ThumbnailIconPath)
