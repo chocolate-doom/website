@@ -64,3 +64,5 @@ end
 
 Liquid::Template.register_tag("thumbnail_path", Jekyll::ThumbnailPath)
 Liquid::Template.register_tag("thumbnail_icon_path", Jekyll::ThumbnailIconPath)
+
+# vim: expandtab ts=8 sw=4 sts=4

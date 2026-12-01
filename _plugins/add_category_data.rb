@@ -65,4 +65,4 @@ Jekyll.logger.info "AddCategoryData:", "plugin loaded"
 
 end
 
-# vim: expandtab ts=4 sw=4
+# vim: expandtab ts=8 sw=4 sts=4
