@@ -13,6 +13,12 @@ class IdentifyThumbs < Generator
             end
         end
         site.data[:thumbs] = thumbs
+        if thumbs.size == 0
+            puts
+            puts "WARNING: No thumbnail files found; running without thumbnails."
+            puts "This is fine for dev; for prod you should run make_thumbnails.sh first."
+            puts
+        end
 
         # Monkey-patch these into the site so other plugins can use them.
         def site.thumbnail_path(filename)
