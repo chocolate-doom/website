@@ -2,7 +2,7 @@
 layout: vector
 ---
 
-{% assign imagefn = page.name | remove_first: ".md" | remove_first: "File:" %}
+{% assign imagefn = page.name | filename_to_page_name | remove_first: "File:" %}
 <a href="/images/{{ imagefn }}">
   <img src="/images/{{ imagefn }}" style="max-width: 100%;">
 </a>

@@ -1,0 +1,30 @@
+
+# This performs transformations between the following things:
+#
+# * Filename: This is the name of the Markdown file with its ".md" extension.
+# * Page name: This is essentially the filename with ".md" stripped.
+# * Title: This is the "human readable name" - what is shown at the very top of
+#   the page as the main heading. Underscores are replaced by spaces.
+
+module CustomFilters
+    def filename_to_page_name(input)
+        input.sub(/.*\//, "").sub(/\.md$/, "")
+    end
+
+    def title_to_page_name(input)
+        input.gsub(" ", "_").gsub("/", "__")
+    end
+
+    def page_name_to_title(input)
+        # Don't transform filenames.
+        if input =~ /^File:/
+            input
+        else
+            input.gsub("__", "/").gsub("_", " ")
+        end
+    end
+end
+
+Liquid::Template.register_filter(CustomFilters)
+
+# vim: expandtab ts=8 sw=4 sts=4

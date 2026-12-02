@@ -11,7 +11,7 @@ layout: vector
 
 {% for subcat in page.category_subcategories %}
     <li>
-        <a href="/Category:{{ subcat | replace: "/", "__" | replace: " ", "_" }}.html">{{ subcat }}</a>
+        <a href="/Category:{{ subcat | title_to_page_name }}.html">{{ subcat }}</a>
     </li>
 {% endfor %}
 
@@ -24,10 +24,9 @@ layout: vector
 <h2> Images </h2>
 
 <ul>
-<!-- TODO: This should be a gallery view, with thumbnails of the images. -->
 
 {% for img in page.category_images %}
-  {% assign imgfile = img | replace: "/", "__" | replace: " ", "_" %}
+  {% assign imgfile = img | title_to_page_name %}
   {% gallerybox filename:imgfile %}
   <a href="/File:{{ imgfile }}.html">{{ imgfile }}</a>
   {% endgallerybox %}
@@ -47,7 +46,7 @@ The following pages are in this category:
 
 {% for cpage in page.category_pages %}
     <li>
-        <a href="/{{ cpage | replace: "/", "__" | replace: " ", "_" }}.html">{{ cpage }}</a>
+        <a href="/{{ cpage | title_to_page_name }}.html">{{ cpage }}</a>
     </li>
 {% endfor %}
 

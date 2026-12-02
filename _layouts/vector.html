@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-{% assign page_title = page.name | remove_first: ".md" | replace: "__", "/" | replace: "_", " " %}
+{% assign page_title = page.name | filename_to_page_name | page_name_to_title %}
 <html class="client-js" lang="en" dir="ltr">
 
 <head>
