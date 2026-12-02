@@ -16,7 +16,7 @@ Intermission timer
 Windows launcher
 {% endimage %}
 
-**Competition Doom (CNDOOM)** is a Chocolate Doom for for [Doom speedruning competition](http://doom.com.hr/?page=compet-n_rules).
+**Competition Doom (CNDOOM)** is a Chocolate Doom for [Doom speedruning competition](http://doom.com.hr/?page=compet-n_rules).
 
 Do not mix COMPET-N and CNDOOM. COMPET-N is for Vanilla (doom2.exe only), while CNDOOM is for Competition Doom (cndoom.exe) client only.
 
