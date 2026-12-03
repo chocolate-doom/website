@@ -5,5 +5,3 @@ categories:
  - Strife_screenshots
 ---
 Screenshot of the launcher for Strife: Veteran Edition.
-
-{% include Strife_screenshot.md  %}

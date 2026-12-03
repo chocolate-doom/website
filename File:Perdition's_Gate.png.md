@@ -6,5 +6,3 @@ categories:
  - WAD_screenshots
 ---
 Perdition\'s Gate being played in Chocolate Doom.
-
-{% include Doom_screenshot.md  %}

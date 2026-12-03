@@ -24,12 +24,17 @@ Each category should have an equivalent file named `Category:Category_name.md`; 
 
 ### Images
 
-Images should be placed in the [images/](https://github.com/chocolate-doom/website/tree/trunk/images) subdirectory, and an equivalent Markdown file that describes the contents of the file (see [File:Chocolate-doom.png.md](/File:Chocolate-doom.png.md) for an example. The Markdown file should give a brief description of the image. If it is a screenshot, it should include the appropriate screenshot template, for example:
-{% raw %}
-```
-{% include Doom_screenshot.md %}
-```
-{% endraw %}
+Images should be placed in the [images/](https://github.com/chocolate-doom/website/tree/trunk/images) subdirectory, and an equivalent Markdown file that describes the contents of the file (see [File:Chocolate-doom.png.md](/File:Chocolate-doom.png.md) for an example. The Markdown file should give a brief description of the image.
+
+If it is a screenshot, make sure to place it in the appropriate category based
+on the game that is depicted:
+
+* [Doom_screenshots](/Category:Doom_screenshots.md)
+* [Heretic_screenshots](/Category:Heretic_screenshots.md)
+* [Hexen_screenshots](/Category:Hexen_screenshots.md)
+* [Strife_screenshots](/Category:Strife_screenshots.md)
+* [Chex_Quest_screenshots](/Category:Chex_Quest_screenshots.md)
+
 {% image filename:"Chocolate-doom.png" %}
 This is a screenshot of Chocolate Doom.
 {% endimage %}

@@ -6,4 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [Obituary](/Obituary.md) running under Chocolate Doom.
-{% include Doom_screenshot.md  %}

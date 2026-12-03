@@ -13,5 +13,3 @@ Screenshot showing Doom being played while using Manjaro Linux with the flavor b
 I\'m using the latest version of the Chocolate Doom port, version 3.0.0, while also using the latest version of Freedoom, version 0.12.1 - how fun!
 
 The desktop background used can be found [here](https://neozones.club/~owly/bg.png).
-
-{% include Doom_screenshot.md  %}

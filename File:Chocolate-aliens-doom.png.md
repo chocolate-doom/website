@@ -6,4 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [Aliens TC](https://doomwiki.org/wiki/Aliens_TC) playing under Chocolate Doom.
-{% include Doom_screenshot.md  %}

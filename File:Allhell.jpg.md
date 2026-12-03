@@ -6,5 +6,3 @@ categories:
  - WAD_screenshots
 ---
 All Hell is Breaking Loose playing under Chocolate Doom.
-
-{% include Doom_screenshot.md  %}

@@ -6,5 +6,3 @@ categories:
  - Feature_screenshots
 ---
 Doom I title screen rendered using libcaca.
-
-{% include Doom_screenshot.md  %}

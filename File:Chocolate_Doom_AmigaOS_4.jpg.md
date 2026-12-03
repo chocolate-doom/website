@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom running on AmigaOS 4. Thanks to Timo Sievänen.
-
-{% include Doom_screenshot.md  %}

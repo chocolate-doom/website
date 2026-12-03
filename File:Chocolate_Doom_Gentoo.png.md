@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom in Gentoo GNU/Linux
-
-{% include Doom_screenshot.md  %}

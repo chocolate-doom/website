@@ -6,4 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [Batman Doom](https://doomwiki.org/wiki/Batman_Doom) playing under Chocolate Doom.
-{% include Doom_screenshot.md  %}

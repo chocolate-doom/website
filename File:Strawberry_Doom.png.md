@@ -7,5 +7,3 @@ categories:
 ## Summary
 
 The latest version of [Strawberry Doom](https://www.chocolate-doom.org/wiki/index.php/Strawberry_Doom) being played with [YakWorld](https://doomwiki.org/wiki/Yak_World)
-
-{% include Doom_screenshot.md %}

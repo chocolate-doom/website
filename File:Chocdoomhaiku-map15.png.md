@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Splat.
-
-{% include Doom_screenshot.md  %}

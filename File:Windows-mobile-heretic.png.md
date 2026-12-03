@@ -6,5 +6,3 @@ categories:
  - Windows_Mobile_screenshots
 ---
 Chocolate Heretic running on Windows Mobile 5.
-
-{% include Heretic_screenshot.md  %}

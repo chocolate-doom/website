@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom running on FreeBSD.
-
-{% include Doom_screenshot.md  %}

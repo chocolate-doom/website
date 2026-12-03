@@ -6,5 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [AvPvT](/AvPvT.md) playing under Chocolate Doom.
-
-{% include Doom_screenshot.md  %}

@@ -6,4 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [STRAIN](/STRAIN.md) running under Chocolate Doom.
-{% include Doom_screenshot.md  %}

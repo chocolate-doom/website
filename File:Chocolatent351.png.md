@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom under Windows NT 3.51
-
-{% include Doom_screenshot.md  %}

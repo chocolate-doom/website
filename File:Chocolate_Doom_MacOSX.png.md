@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom on MacOS X.
-
-{% include Doom_screenshot.md  %}

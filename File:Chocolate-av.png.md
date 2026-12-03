@@ -6,5 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [Alien Vendetta](/Alien_Vendetta.md) running in Chocolate Doom.
-
-{% include Doom_screenshot.md  %}

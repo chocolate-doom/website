@@ -5,5 +5,3 @@ categories:
  - Doom_screenshots
 ---
 Screenshot of French Doom II
-
-{% include Doom_screenshot.md %}

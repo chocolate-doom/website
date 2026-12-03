@@ -6,4 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom running on the [OSWALD](http://beaversource.oregonstate.edu/projects/cspfl) embedded platform (thanks to exp\[x\]).
-{% include Doom_screenshot.md  %}

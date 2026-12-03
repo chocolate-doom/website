@@ -6,5 +6,3 @@ categories:
  - Feature_screenshots
 ---
 Three screen mode running on a single machine with the new multiplayer code.
-
-{% include Doom_screenshot.md  %}

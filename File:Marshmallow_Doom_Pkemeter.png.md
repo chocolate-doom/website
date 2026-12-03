@@ -4,5 +4,3 @@ redirect_from:
 categories:
  - Doom_screenshots
 ---
-
-{% include Doom_screenshot.md %}

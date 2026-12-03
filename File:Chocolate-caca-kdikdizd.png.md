@@ -7,5 +7,3 @@ categories:
  - WAD_screenshots
 ---
 Chocolate Doom running under libcaca.
-
-{% include Doom_screenshot.md  %}

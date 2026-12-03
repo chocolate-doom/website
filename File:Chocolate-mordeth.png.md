@@ -6,5 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [Mordeth](/Mordeth.md) running under Chocolate Doom.
-
-{% include Doom_screenshot.md  %}

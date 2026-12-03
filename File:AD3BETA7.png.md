@@ -6,5 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [Aliens Doom 3.0](/Aliens_Doom_3.0.md) running in Chocolate Doom.
-
-{% include Doom_screenshot.md  %}

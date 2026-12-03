@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Screenshot of Chocolate Doom playing under Microsoft Windows.
-
-{% include Chex_Quest_screenshot.md  %}

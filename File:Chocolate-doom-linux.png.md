@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom under Ubuntu 8.04.
-
-{% include Doom_screenshot.md  %}

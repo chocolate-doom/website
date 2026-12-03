@@ -6,4 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [Eternal Doom](https://doomwiki.org/wiki/Eternal_Doom) playing under Chocolate Doom.
-{% include Doom_screenshot.md  %}

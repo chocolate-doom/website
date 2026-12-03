@@ -5,5 +5,3 @@ categories:
  - Doom_screenshots
 ---
 Competition Doom ingame timer
-
-{% include Doom_screenshot.md %}

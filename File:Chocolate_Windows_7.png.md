@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom on Microsoft Windows 7
-
-{% include Doom_screenshot.md  %}

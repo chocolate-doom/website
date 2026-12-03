@@ -6,5 +6,3 @@ categories:
  - WAD_screenshots
 ---
 [WolfenDOOM](/WolfenDOOM.md) running under Chocolate Doom.
-
-{% include Doom_screenshot.md  %}

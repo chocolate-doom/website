@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Map 30 Doom II Haiku operating system. Still alive.
-
-{% include Doom_screenshot.md  %}

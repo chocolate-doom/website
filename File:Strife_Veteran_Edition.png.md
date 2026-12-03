@@ -5,5 +5,3 @@ categories:
  - Strife_screenshots
 ---
 Screenshot of [Strife: Veteran Edition](/Strife:_Veteran_Edition.md).
-
-{% include Strife_screenshot.md  %}

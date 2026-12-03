@@ -5,5 +5,3 @@ categories:
  - Doom_screenshots
 ---
 Mouse sensitivity
-
-{% include Doom_screenshot.md %}

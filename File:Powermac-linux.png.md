@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom running under Linux on my Performa 6400 PowerMac.
-
-{% include Doom_screenshot.md  %}

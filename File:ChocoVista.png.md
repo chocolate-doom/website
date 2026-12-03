@@ -6,5 +6,3 @@ categories:
  - Platform_screenshots
 ---
 Chocolate Doom on Windows Vista.
-
-{% include Doom_screenshot.md  %}

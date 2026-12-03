@@ -5,5 +5,3 @@ categories:
  - Doom_screenshots
 ---
 Competition Doom intermission timer
-
-{% include Doom_screenshot.md %}

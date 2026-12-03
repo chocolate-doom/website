@@ -6,5 +6,3 @@ categories:
  - Feature_screenshots
 ---
 Chocolate Doom three monitor mode running windowed across two monitors.
-
-{% include Doom_screenshot.md  %}

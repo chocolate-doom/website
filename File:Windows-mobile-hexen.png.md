@@ -6,5 +6,3 @@ categories:
  - Windows_Mobile_screenshots
 ---
 Chocolate Hexen running on Windows Mobile.
-
-{% include Hexen_screenshot.md  %}

@@ -5,5 +5,3 @@ categories:
  - Doom_screenshots
 ---
 Ingame timer
-
-{% include Doom_screenshot.md  %}
