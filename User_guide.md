@@ -43,6 +43,10 @@ Doomworld forums [discussion thread](https://www.doomworld.com/vb/source-ports/8
 Email [the Chocolate Doom development mailing list](mailto:chocolate-doom-dev-list@chocolate-doom.org)
 : Contact the authors of the source port directly.
 
+## Dev builds
+
+Information about the latest development builds of Chocolate Doom [can be found here](/Dev_builds.md).
+
 ## Bugs
 
 If you discover a bug, please [submit a bug report](https://github.com/chocolate-doom/chocolate-doom/issues). However, some bugs are actually intended behavior. See the NOT-BUGS file that was included in your download (viewable {% include Srclink.md filename="NOT-BUGS.md" text="here" %}).

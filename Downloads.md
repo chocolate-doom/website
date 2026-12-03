@@ -9,7 +9,7 @@ redirect_from:
  - /downloads/3.0.0/
  - /downloads/3.0.1/
 ---
-Click below to download the latest release of Chocolate Doom (**version {{ site.relversion }}**, released {{ site.reldate }}). You can also read [the release notes for this release](https://github.com/chocolate-doom/chocolate-doom/releases/tag/chocolate-doom-{{ site.relversion }}) to find out what\'s new, along with this, an [autobuild of the port can be found here](http://latest.chocolate-doom.org/).
+Click below to download the latest release of Chocolate Doom (**version {{ site.relversion }}**, released {{ site.reldate }}). You can also read [the release notes for this release](https://github.com/chocolate-doom/chocolate-doom/releases/tag/chocolate-doom-{{ site.relversion }}) to find out what\'s new.
 
 {% assign url="https://github.com/chocolate-doom/chocolate-doom/releases/download/chocolate-doom-" | append: site.relversion | append: "/chocolate-doom-" | append: site.relversion | append: "-win64.zip" %}
 {% capture caption %}

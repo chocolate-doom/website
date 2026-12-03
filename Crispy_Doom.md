@@ -20,8 +20,7 @@ Crispy Doom is a friendly fork of [Chocolate Doom](/Chocolate_Doom.md) that prov
 
 The canonical homepage for Crispy Doom is <https://github.com/fabiangreffrath/crispy-doom>. This page hosts the Crispy Doom source code and provides building instructions as well as official binary releases for Windows XP / Vista / 7 / 8.1 / 10 (both x86 and x64 editions).
 
-Daily builds of Crispy Doom can be found here:
-<http://latest.chocolate-doom.org/>
+Information about dev builds of Crispy Doom [can be found here](/Dev_builds.md).
 
 Crispy Doom can play nearly all variants of Doom. If you don\'t own any, you may download the [Shareware version of Doom](http://cdn.debian.net/debian/pool/non-free/d/doom-wad-shareware/doom-wad-shareware_1.9.fixed.orig.tar.gz), extract it and copy the DOOM1.WAD file into your Crispy Doom directory. Alternatively, you may want to play Crispy Doom with [Freedoom](/Freedoom.md) and a MegaWAD.
 
