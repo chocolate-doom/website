@@ -18,6 +18,11 @@ Simple instructions:
 2.  [Download Freedoom](https://freedoom.github.io/download.html) from the website, and move the *freedoom1.wad* and *freedoom2.wad* files into the same folder as Chocolate Doom.
 3.  Run Chocolate Doom.
 
+## Screenshots
+
+[Category:Freedoom screenshots](/Category:Freedoom_screenshots.md) contains
+screenshots of Freedoom being played with Chocolate Doom.
+
 ## External links {#external_links}
 
 - [Freedoom website](https://freedoom.github.io/)

@@ -4,6 +4,7 @@ redirect_from:
  - /wiki/index.php/File:ManjaroLinux_with_the_flavor_being_Xfce.png
  - /File:ManjaroLinux_with_the_flavor_being_Xfce.png.html
 categories:
+ - Freedoom_screenshots
  - Platform_screenshots
 ---
 ## Summary

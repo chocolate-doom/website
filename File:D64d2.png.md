@@ -2,6 +2,7 @@
 redirect_from:
  - /wiki/index.php/File:D64d2.png
 categories:
+ - Freedoom_screenshots
  - WAD_screenshots
 ---
 ## Summary
