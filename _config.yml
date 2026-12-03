@@ -3,8 +3,7 @@
 title: Chocolate Doom
 description: >-
   Chocolate Doom is a Doom source port that focuses on historical accuracy.
-baseurl: /
-url: https://www.chocolate-doom.org/
+url: https://www.chocolate-doom.org
 
 # These control the version that is linked to on the Downloads page. They
 # should be updated whenever there's a new release. Please make sure to update
