@@ -1,0 +1,5 @@
+{% if_in_category include.category %}
+{% capture game %}<a href="{{ include.game_link }}">{{ include.game }}</a>{% endcapture %}
+{% capture gameauthor %}<a href="{{ include.game_author_link }}">{{ include.game_author }}</a>{% endcapture %}
+{% include Fair_use_screenshot.md game=game gameauthor=gameauthor %}
+{% endif_in_category %}

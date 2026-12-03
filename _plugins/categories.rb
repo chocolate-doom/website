@@ -61,7 +61,25 @@ class AddCategoryData < Generator
     end
 end
 
+class IfInCategoryTag < Liquid::Block
+    def initialize(tag_name, markup, tokens)
+        super
+        @markup = markup.strip
+    end
+
+    def render(context)
+        categories = (context["page.categories"] or [])
+        catname = context[@markup]
+        if categories.include? catname
+            super.to_s.strip
+        else
+            ""
+        end
+    end
+end
+
 Jekyll.logger.info "AddCategoryData:", "plugin loaded"
+Liquid::Template.register_tag("if_in_category", IfInCategoryTag)
 
 end
 
