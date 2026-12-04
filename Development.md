@@ -1,4 +1,5 @@
 ---
+description: Information about Chocolate Doom's development process and current status.
 redirect_from:
  - /wiki/index.php/Development
 ---

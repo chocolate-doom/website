@@ -1,4 +1,5 @@
 ---
+description: Top-level page for the Chocolate Doom user guide.
 redirect_from:
  - /wiki/index.php/User_guide
  - /wiki/index.php/Help

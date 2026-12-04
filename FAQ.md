@@ -1,4 +1,5 @@
 ---
+description: Frequently asked questions about Chocolate Doom.
 redirect_from:
  - /wiki/index.php/FAQ
 categories:

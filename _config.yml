@@ -5,6 +5,10 @@ description: >-
   Chocolate Doom is a Doom source port that focuses on historical accuracy.
 url: https://www.chocolate-doom.org
 
+# These variables control the content of "social cards" (how links appear when
+# shared on social media)
+social_image: /images/Chocolate-doom.png
+
 # These control the version that is linked to on the Downloads page. They
 # should be updated whenever there's a new release. Please make sure to update
 # both variables.

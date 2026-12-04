@@ -1,4 +1,5 @@
 ---
+description: Screenshots of Chocolate Doom in action.
 redirect_from:
  - /wiki/index.php/Screenshots
  - /wiki/index.php/Main:Screenshots

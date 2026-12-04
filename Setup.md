@@ -1,4 +1,5 @@
 ---
+description: Top-level documentation page for Chocolate Doom's setup tool.
 redirect_from:
  - /wiki/index.php/Setup
  - /setup

@@ -1,4 +1,6 @@
 ---
+description: Downloads for the latest release of Chocolate Doom.
+
 # The old Chocolate Doom website used to have a /downloads/ directory with
 # release binaries. We now instead point to the releases page on Github.
 # Here, we redirect that directory and the subdirectories for several recent
