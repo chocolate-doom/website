@@ -1,6 +1,16 @@
 ---
+description: Formatting tips for contributors to the Chocolate Doom website.
 ---
 This website is based on [Markdown](https://en.wikipedia.org/wiki/Markdown) and [Jekyll](https://en.wikipedia.org/wiki/Jekyll_(software)), with various functionality to reproduce some of the features of MediaWiki. This page details how to use some of this functionality.
+
+### Front matter
+
+Every `.md` file must have a *front matter* block at the top, or it will not be processed by Jekyll and will not appear on the website as expected. The bare minimum is an empty block, but ideally should include a one-sentence description of the page (this appears in social media cards when the page is shared). For example:
+```yaml
+---
+description: Description of how to play greenfish.wad with Chocolate Doom.
+---
+```
 
 ### Page titles and filenames
 
@@ -14,7 +24,7 @@ Unlike MediaWiki, there is no requirement that the first character of a page's t
 
 ### Categories
 
-Pages can be placed in categories, and most pages should be placed in at least one category. To place a page in a category, add the `categories:` list in the front matter:
+Pages can be placed in categories, and most pages should be placed in at least one category. To place a page in a category, add a `categories:` list to the front matter:
 ```yaml
 categories:
  - Features
