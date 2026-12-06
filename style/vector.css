@@ -1249,6 +1249,7 @@
         display: inline-block;
         margin: 10px;
         vertical-align: top;
+        overflow-wrap: break-word;
     }
 
     .gallerybox .thumb {
