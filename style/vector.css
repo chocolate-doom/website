@@ -2144,6 +2144,19 @@
     }
 }
 
+/* Overrides for display on mobile devices (smartphones etc.) */
+@media only screen and (max-width: 600px) {
+    /* We currently disable the sidebar and most other frivolities.
+       TODO: Maybe add mobile-friendly versions of these? */
+    #mw-navigation, #mw-page-base, #mw-head-base {
+        display: none;
+    }
+
+    #content {
+        margin-left: 0;
+    }
+}
+
 #n-Source-code {
     background-image: url(/icons/githubicon.png);
     background-position: top left;
