@@ -2155,6 +2155,15 @@
     #content {
         margin-left: 0;
     }
+
+    /* We display images inline, rather than trying to make them appear
+       floating to the right. */
+    table.floatright,
+    div.floatright,
+    div.tright {
+        float: none;
+        clear: both;
+    }
 }
 
 #n-Source-code {
