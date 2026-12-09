@@ -4,8 +4,8 @@
 {% endif %}
 <div class="thumb {{ tright }}">
   <div class="thumbinner">
-    <iframe width="{{ include.width | default: "640" }}"
-            height="{{ include.height | default: "360" }}"
+    <iframe {% if include.right %} width="300" {% endif %}
+        style="aspect-ratio: {{ include.aspect_ratio | default: "1.333" }};"
         src="https://www.youtube.com/embed/{{ include.id }}"
         title="YouTube video player"
         frameborder="0"

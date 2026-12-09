@@ -89,7 +89,7 @@ To embed a Youtube video in a page, use the `YoutubeEmbed.md` include. For examp
 {% endraw %}
 Produces the following:
 {% include YoutubeEmbed.md id="Sznmfmtebf4" %}
-There are additional `width` and `height` parameters that can be used to override the default video dimensions.
+There is an additional `aspect_ratio` parameter that can be used to override the video's aspect ratio; the default is 1.333 (4:3).
 
 ### Doom Wiki links
 
