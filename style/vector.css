@@ -2163,6 +2163,7 @@
     div.tright {
         float: none;
         clear: both;
+        margin-inline: auto;
     }
 }
 
