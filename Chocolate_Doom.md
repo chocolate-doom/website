@@ -6,6 +6,8 @@ redirect_from:
  - /wiki/index.php/New_front_page
  - /New_front_page.html
  - /index.html
+ - /wiki/
+ - /wiki/index.php/
 ---
 
 <img src="{% thumbnail_path "Chocolate-doom.png" %}"
