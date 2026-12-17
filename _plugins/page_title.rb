@@ -25,6 +25,19 @@ module CustomFilters
     end
 end
 
+class PageTitleGenerator < Jekyll::Generator
+    include CustomFilters
+    safe true
+    priority :high
+
+    def generate(site)
+        site.pages.each do |page|
+            page_name = filename_to_page_name(page.name)
+            page.data["title"] = page_name_to_title(page_name)
+        end
+    end
+end
+
 Liquid::Template.register_filter(CustomFilters)
 
 # vim: expandtab ts=8 sw=4 sts=4
