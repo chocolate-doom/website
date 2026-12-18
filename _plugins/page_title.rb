@@ -25,6 +25,9 @@ module CustomFilters
     end
 end
 
+# PageTitleGenerator sets the title property on every page, based on the
+# filename. This is needed for the jekyll-client-search plugin, which won't
+# index pages unless the title is set.
 class PageTitleGenerator < Jekyll::Generator
     include CustomFilters
     safe true
@@ -32,8 +35,11 @@ class PageTitleGenerator < Jekyll::Generator
 
     def generate(site)
         site.pages.each do |page|
-            page_name = filename_to_page_name(page.name)
-            page.data["title"] = page_name_to_title(page_name)
+            # We don't include File: pages, to avoid cluttering search results.
+            if page.name !~ /^File:/
+                page_name = filename_to_page_name(page.name)
+                page.data["title"] = page_name_to_title(page_name)
+            end
         end
     end
 end

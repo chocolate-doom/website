@@ -2167,6 +2167,66 @@
     }
 }
 
+/* Styling for the drop-down search box. This is from the jekyll-client-search
+   README file. */
+.sr-only {
+    display: none
+}
+
+.client-search-dropdown {
+    position: relative;
+}
+
+.client-search-dropdown [role="listbox"] {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 300px;
+    z-index: 30;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 0;
+    padding: 0;
+}
+
+.client-search-dropdown [role="listbox"] ul[role="presentation"] {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.client-search-dropdown [role="option"] {
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+}
+
+.client-search-dropdown [role="option"]:hover,
+.client-search-dropdown [role="option"][aria-selected="true"] {
+    background: #f5f5f5;
+}
+
+/* Type-based styling via data attributes */
+.client-search-dropdown [role="option"][data-source="documents"] {
+    border-left: 3px solid #48c774;
+}
+
+.client-search-dropdown [role="option"][data-file-type="pdf"]::before {
+    content: "PDF";
+    background: #ff0000;
+    color: white;
+    padding: 0 0.3em;
+    font-size: 0.7em;
+    margin-right: 0.3em;
+}
+
+.client-search-dropdown-link {
+    font-size: 14px;
+}
+
+.client-search-dropdown-item:hover {
+    background: #ddd;
+}
+
 #n-Source-code {
     background-image: url(/icons/githubicon.png);
     background-position: top left;

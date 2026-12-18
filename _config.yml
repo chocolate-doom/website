@@ -25,6 +25,13 @@ plugins:
   - jekyll-redirect-from
   - jekyll-relative-links
   - jekyll-sitemap
+  - jekyll-client-search
+
+client_search:
+  include_pages: true
+  dropdown:
+    enabled: true
+    redirect_url: /Site_search.html
 
 relative_links:
   enabled: true
