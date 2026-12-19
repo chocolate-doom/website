@@ -49,4 +49,4 @@ raven-branch is now obsolete. Version 2.0 of Chocolate Doom integrated the chang
 
 ## External links {#external_links}
 
-- {% include Gitbranch.md name="raven-branch" %} - final version, before the merge into [v2-branch](/v2-branch.md).
+- {% include Gitbranch.md name="raven-branch" %} (final version, before the merge into [v2-branch](/v2-branch.md))

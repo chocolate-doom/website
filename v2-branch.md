@@ -15,4 +15,4 @@ v2-branch became the new codebase for Chocolate Doom with the release of version
 
 ## External links {#external_links}
 
-- {% include Gitbranch.md name="v2-branch" %} - final version, before the v2.0 release.
+- {% include Gitbranch.md name="v2-branch" %} (final version, before the v2.0 release)
