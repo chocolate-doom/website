@@ -42,7 +42,10 @@ for src in images/*; do
 
     case $src in
         *.png|*.PNG)
-            pngnq -e .png -f $dst
+            # We ignore error exit codes here as they do not usually indicate
+            # an error; pngquant uses them to indicate it couldn't improve
+            # upon the existing image.
+            pngquant -Q 85 --nofs -s 1 --ext .png -f $dst || true
             ;;
     esac
     dst_size=$(stat -c "%s" $dst)

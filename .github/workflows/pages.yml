@@ -33,7 +33,7 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt update
-          sudo apt -q install imagemagick pngnq
+          sudo apt -q install imagemagick pngquant
       - name: Checkout
         uses: actions/checkout@v7
       - name: Setup Ruby
